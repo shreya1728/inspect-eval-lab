@@ -1,0 +1,7 @@
+inspect-ai>=0.3.297   # the notebooks use features from this version (e.g. reasoning_summary, SampleScore metrics)
+openai
+anthropic
+python-dotenv
+datasets              # simpleqa_eval.py loads a Hugging Face dataset
+matplotlib            # notebook graphs
+ipykernel             # run the notebooks in Jupyter or VS Code

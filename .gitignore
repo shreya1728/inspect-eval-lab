@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local copies of the older versions of the code (not published)
+local_tr_backup/
+
+# Apollo Research's repository is cloned separately (see README)
+insider-trading/
+
+# Eval logs: only the full-run results are committed
+failed_runs/
+failed_runs_claude/
+failed_runs_no_scratchpad/
